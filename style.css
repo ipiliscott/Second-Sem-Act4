@@ -1,0 +1,115 @@
+.parent{
+    border: 5px solid black;
+    height: 750px;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    gap: 20px;
+}
+.child{
+    border: 2px solid red;
+    background-color: yellow;
+    width: 100px;
+    height: 100px;
+}
+.parent1{
+    border: 5px solid black;
+    height: 750px;
+    display: flex;
+    margin-top: 5px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: end;
+    gap: 20px;
+}
+.child1{
+    border: 2px solid red;
+    background-color: yellow;
+    width: 100px;
+    height: 100px;
+}
+.parent2{
+    border: 5px solid black;
+    height: 750px;
+    display: flex;
+    margin-top: 5px;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.child2{
+    border: 2px solid red;
+    background-color: yellow;
+    width: 100px;
+    height: 100px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
